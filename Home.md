@@ -8,7 +8,8 @@
   <li>Backend: Python 3</li>
 </ol>
 
-```import numpy as np
+```python 
+import numpy as np
 import matplotlib.pyplot as plt
 import math
 
@@ -164,3 +165,4 @@ print('Final value of w: {}\nFinal value of b: {}'.format(final_w, final_b))
 ml_object.visualize_sigmoid()
 ml_object.visualize_result()
 ml_object.visualize_xygraph()
+```
