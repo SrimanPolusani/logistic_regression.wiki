@@ -163,4 +163,4 @@ final_w, final_b, _ = ml_object.gradient_descent()
 print('Final value of w: {}\nFinal value of b: {}'.format(final_w, final_b))
 ml_object.visualize_sigmoid()
 ml_object.visualize_result()
-ml_object.visualize_xygraph()```
+ml_object.visualize_xygraph()
