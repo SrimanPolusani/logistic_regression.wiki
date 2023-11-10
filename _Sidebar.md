@@ -1,1 +1,0 @@
-![final sigmoid](https://github.com/SrimanPolusani/logistic_regression/blob/master/sigmoid2.png?raw=true)
