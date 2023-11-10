@@ -5,7 +5,7 @@
 
 # Tools used
 * Frameworks & Modules: Numpy, Mathplotlib, Math
-* Backend: Python 3 
+* Programming Language: Python 3 
 
 # Code
 ```python 
